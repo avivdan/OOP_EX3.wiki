@@ -11,4 +11,4 @@
 
 ## sSCC
 ![sScc](https://github.com/avivdan/OOP_EX3/blob/master/pics/SCCsingal.png)
-> Here we can se that even when transpose the graph in java the gap isn't that big
+> Here we can see that even when transpose in the graph java the gap isn't that big and java is run faster
