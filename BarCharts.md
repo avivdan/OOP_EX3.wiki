@@ -44,3 +44,5 @@ if __name__ == '__main__':
     # create_random_graph(nodes=10)
     print("wow")
 ```
+
+![wow](https://github.com/avivdan/OOP_EX3/blob/master/pics/SCCsingal.png)
