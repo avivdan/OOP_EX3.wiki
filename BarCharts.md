@@ -32,3 +32,15 @@ def build_bar_chart():
     ax.set_xticklabels(labels)
     ax.legend()
 ```
+
+### After all of that 
+
+```
+# uncomment build_bar_chart and run
+if __name__ == '__main__':
+    # check_runtime()
+    # networkX()
+    build_bar_chart()
+    # create_random_graph(nodes=10)
+    print("wow")
+```
