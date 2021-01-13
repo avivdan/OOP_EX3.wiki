@@ -23,7 +23,7 @@ My Laptop have the specs of:
 ```
 ---
 
-Random Graph
+A0 graph from last assignment
 ![A0 graph from last assignment](https://github.com/avivdan/OOP_EX3/blob/master/pics/A0.png)
 
 
