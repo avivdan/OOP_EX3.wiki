@@ -22,3 +22,13 @@ My Laptop have the specs of:
  and it's mat black 
 ```
 ---
+
+Random Graph
+![A0 graph from last assignment](https://github.com/avivdan/OOP_EX3/blob/master/pics/A0.png)
+
+
+---
+
+[readme](https://github.com/avivdan/OOP_EX3#readme)
+
+---
